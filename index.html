@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Early Disease Screening Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Early Disease Screening Tool</h1>
+        <p>Upload medical images for preliminary analysis of diabetes, heart conditions, or cancer signs.</p>
+    </header>
+    <main>
+        <section class="upload-section">
+            <h2>Upload Image</h2>
+            <input type="file" id="imageUpload" accept="image/*">
+            <button id="analyzeBtn">Analyze Image</button>
+        </section>
+        <section class="results-section">
+            <h2>Analysis Results</h2>
+            <div id="imageDisplay"></div>
+            <div id="results"></div>
+        </section>
+    </main>
+    <footer>
+        <p>Note: This is a prototype. Consult a medical professional for actual diagnosis.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
